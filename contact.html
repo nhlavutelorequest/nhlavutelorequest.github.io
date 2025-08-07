@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Me - Request Nhlavutelo Malungani</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1>Let's Connect & Collaborate</h1>
+      <p class="header-subtitle">Ready to bring your ideas to life through innovative software solutions</p>
+      <nav>
+        <a href="#contact-hero" class="nav-link smooth-scroll">Get In Touch</a>
+        <a href="#contact-form" class="nav-link smooth-scroll">Send Message</a>
+        <a href="#contact-info" class="nav-link smooth-scroll">Contact Info</a>
+        <a href="#location-map" class="nav-link smooth-scroll">Location</a>
+        <a href="#social-connect" class="nav-link smooth-scroll">Social</a>
+        <a href="index.html" class="nav-link">← Back to Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-hero" id="contact-hero">
+      <div class="hero-content">
+        <h2>Ready to Start Your Next Project?</h2>
+        <p class="hero-description">
+          Whether you're looking for a dedicated developer to join your team, seeking collaboration 
+          on an innovative project, or simply want to discuss the latest in software development, 
+          I'm always excited to connect with fellow technology enthusiasts and professionals.
+        </p>
+        <div class="contact-highlights">
+          <div class="highlight-card">
+            <div class="highlight-icon">⚡</div>
+            <h3>Quick Response</h3>
+            <p>Usually respond within 24 hours</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">🤝</div>
+            <h3>Professional Collaboration</h3>
+            <p>Open to freelance & full-time opportunities</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">💡</div>
+            <h3>Innovation Focus</h3>
+            <p>Passionate about cutting-edge technology</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-form-section" id="contact-form">
+      <h2>📝 Send Me a Message</h2>
+      
+      <div class="form-container">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required>
+            <span class="form-icon">👤</span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required>
+            <span class="form-icon">📧</span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone">
+            <span class="form-icon">📱</span>
+          </div>
+
+          <div class="form-group">
+            <label for="company">Company/Organization</label>
+            <input type="text" id="company" name="company">
+            <span class="form-icon">🏢</span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject *</label>
+            <select id="subject" name="subject" required>
+              <option value="">Select a subject</option>
+              <option value="collaboration">Project Collaboration</option>
+              <option value="job-opportunity">Job Opportunity</option>
+              <option value="freelance">Freelance Project</option>
+              <option value="consultation">Technical Consultation</option>
+              <option value="networking">Professional Networking</option>
+              <option value="other">Other</option>
+            </select>
+            <span class="form-icon">📋</span>
+          </div>
+
+          <div class="form-group">
+            <label for="budget">Project Budget (Optional)</label>
+            <select id="budget" name="budget">
+              <option value="">Select budget range</option>
+              <option value="under-5k">Under R5,000</option>
+              <option value="5k-15k">R5,000 - R15,000</option>
+              <option value="15k-50k">R15,000 - R50,000</option>
+              <option value="50k-plus">R50,000+</option>
+              <option value="discuss">Let's Discuss</option>
+            </select>
+            <span class="form-icon">💰</span>
+          </div>
+
+          <div class="form-group">
+            <label for="timeline">Project Timeline</label>
+            <select id="timeline" name="timeline">
+              <option value="">Select timeline</option>
+              <option value="asap">ASAP</option>
+              <option value="1-month">Within 1 month</option>
+              <option value="3-months">1-3 months</option>
+              <option value="6-months">3-6 months</option>
+              <option value="flexible">Flexible timeline</option>
+            </select>
+            <span class="form-icon">⏰</span>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project, requirements, or how we can work together..."></textarea>
+            <span class="form-icon">💬</span>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label for="newsletter">Subscribe to my newsletter for tech updates and project insights</label>
+          </div>
+
+          <button type="submit" class="submit-btn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-icon">🚀</span>
+          </button>
+        </form>
+
+        <div class="form-success" id="formSuccess" style="display: none;">
+          <div class="success-icon">✅</div>
+          <h3>Message Sent Successfully!</h3>
+          <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-info-section" id="contact-info">
+      <h2>📞 Contact Information</h2>
+      
+      <div class="contact-info-grid">
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="contact-icon">📧</div>
+          <h3>Email</h3>
+          <p class="contact-value">nhlavutelorequestmalungani@gmail.com</p>
+          <a href="mailto:nhlavutelorequestmalungani@gmail.com" class="contact-link">Send Email</a>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="contact-icon">📱</div>
+          <h3>Phone</h3>
+          <p class="contact-value">+27 732 297 405</p>
+          <a href="tel:+27732297405" class="contact-link">Call Now</a>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="contact-icon">💼</div>
+          <h3>LinkedIn</h3>
+          <p class="contact-value">Professional Network</p>
+          <a href="https://www.linkedin.com/in/request-malungani-a90972352" target="_blank" class="contact-link">Connect</a>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="contact-icon">💻</div>
+          <h3>GitHub</h3>
+          <p class="contact-value">Code Repository</p>
+          <a href="https://github.com/your-username" target="_blank" class="contact-link">View Projects</a>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="contact-icon">📍</div>
+          <h3>Location</h3>
+          <p class="contact-value">Pretoria, Gauteng, South Africa</p>
+          <a href="#location-map" class="contact-link smooth-scroll">View Map</a>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="contact-icon">🕒</div>
+          <h3>Availability</h3>
+          <p class="contact-value">Mon - Fri: 9AM - 6PM SAST</p>
+          <span class="status-indicator online">● Available</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="location-section" id="location-map">
+      <h2>📍 My Location</h2>
+      
+      <div class="location-content">
+        <div class="location-info">
+          <h3>Based in Pretoria, Gauteng</h3>
+          <p>
+            I'm located in the heart of South Africa's technology hub, with easy access to 
+            major business districts and tech companies. Available for local meetings, 
+            remote collaboration, and travel for the right opportunities.
+          </p>
+          <div class="location-details">
+            <div class="location-item">
+              <span class="location-label">City:</span>
+              <span class="location-text">Pretoria</span>
+            </div>
+            <div class="location-item">
+              <span class="location-label">Province:</span>
+              <span class="location-text">Gauteng</span>
+            </div>
+            <div class="location-item">
+              <span class="location-label">Province:</span>
+              <span class="location-text">Limpopo</span>
+            </div>
+            <div class="location-item">
+              <span class="location-label">Province:</span>
+              <span class="location-text">Mpumalanga</span>
+            </div>
+            <div class="location-item">
+              <span class="location-label">Country:</span>
+              <span class="location-text">South Africa</span>
+            </div>
+            <div class="location-item">
+              <span class="location-label">Timezone:</span>
+              <span class="location-text">SAST (UTC+2)</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="map-placeholder">
+          <div class="map-content">
+            <div class="map-icon">🗺️</div>
+            <h4>Interactive Map</h4>
+            <p>Pretoria, Gauteng,Limpopo,Mpumalanga, South Africa</p>
+            <button class="map-btn" onclick="openMap()">Open in Maps</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="social-connect-section" id="social-connect">
+      <h2>🌐 Let's Connect on Social Media</h2>
+      
+      <div class="social-grid">
+        <a href="https://www.linkedin.com/in/request-malungani-a90972352" target="_blank" class="social-card linkedin">
+          <div class="social-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn">
+          </div>
+          <h3>LinkedIn</h3>
+          <p>Professional networking and career updates</p>
+          <span class="social-handle">@request-malungani</span>
+        </a>
+
+        <a href="nhlavutelorequest https://share.google/L0ZB5xwto0i03yQlTe" target="_blank" class="social-card github">
+          <div class="social-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+          </div>
+          <h3>GitHub</h3>
+          <p>Code repositories and open source contributions</p>
+          <span class="social-handle">@nhlavuteloquest</span>
+        </a>
+
+        <a href="mailto:nhlavutelorequestmalungani@gmail.com" class="social-card email">
+          <div class="social-icon">📧</div>
+          <h3>Email</h3>
+          <p>Direct communication for business inquiries</p>
+          <span class="social-handle">nhlavuteloquest@gmail.com</span>
+        </a>
+
+      </div>
+    </section>
+
+    <section class="collaboration-section">
+      <h2>🤝 Collaboration Opportunities</h2>
+      
+      <div class="collaboration-grid">
+        <div class="collab-card">
+          <div class="collab-icon">💼</div>
+          <h3>Full-Time Positions</h3>
+          <p>Open to exciting full-time software development roles in innovative companies</p>
+          <ul>
+            <li>Junior/Mid-level Developer Roles</li>
+            <li>Full-Stack Development Positions</li>
+            <li>Cloud Development Opportunities</li>
+            <li>Fintech Industry Roles</li>
+            <li>Business Analysis</li>
+            <li>IT Help Desk</li>
+          </ul>
+        </div>
+
+        <div class="collab-card">
+          <div class="collab-icon">🚀</div>
+          <h3>Freelance Projects</h3>
+          <p>Available for freelance development work and consulting services</p>
+          <ul>
+            <li>Web Application Development</li>
+            <li>Database Design & Implementation</li>
+            <li>API Development & Integration</li>
+            <li>Technical Consulting</li>
+          </ul>
+        </div>
+
+        <div class="collab-card">
+          <div class="collab-icon">🎓</div>
+          <h3>Learning Partnerships</h3>
+          <p>Interested in collaborative learning and mentorship opportunities</p>
+          <ul>
+            <li>Study Groups & Bootcamps</li>
+            <li>Open Source Contributions</li>
+            <li>Tech Community Involvement</li>
+            <li>Knowledge Sharing Sessions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-info">
+        <p>&copy; 2025 Request Nhlavutelo Malungani. All rights reserved.</p>
+        <p>Software Developer | Problem Solver | Ready to Collaborate</p>
+      </div>
+      <div class="footer-contact">
+        <a href="mailto:nhlavutelorequestmalungani@gmail.com">nhlavutelorequestmalungani@gmail.com</a>
+        <a href="tel:+27732297405">+27 732 297 405</a>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    /* Enhanced CSS with advanced styling and animations */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                  url('https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, rgba(102, 126, 234, 0.9) 0%, rgba(118, 75, 162, 0.9) 100%);
+      color: white;
+      padding: 2rem 0;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      text-align: center;
+    }
+
+    .header-content h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .header-subtitle {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-bottom: 2rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 25px;
+      background: rgba(255,255,255,0.1);
+      transition: all 0.3s ease;
+      font-weight: 500;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .nav-link:hover, .nav-link.active-section {
+      background: rgba(255,255,255,0.2);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(255,255,255,0.2);
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    section {
+      margin: 3rem 0;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 15px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .contact-hero {
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+
+    .contact-hero h2 {
+      color: #667eea;
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-description {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      color: #555;
+      max-width: 900px;
+      margin: 0 auto 2rem;
+    }
+
+    .contact-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .highlight-card {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(102, 126, 234, 0.1);
+      border-radius: 15px;
+      border-left: 4px solid #667eea;
+      transition: all 0.3s ease;
+    }
+
+    .highlight-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(102, 126, 234, 0.2);
+    }
+
+    .highlight-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .highlight-card h3 {
+      color: #667eea;
+      margin-bottom: 1rem;
+    }
+
+    section h2 {
+      color: #667eea;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      border-bottom: 3px solid #ea66c2;
+      padding-bottom: 1rem;
+    }
+
+    .form-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .contact-form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .form-group {
+      position: relative;
+    }
+
+    .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 1rem 3rem 1rem 1rem;
+      border: 2px solid rgba(102, 126, 234, 0.2);
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: #ea66c9;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .form-icon {
+      position: absolute;
+      right: 1rem;
+      top: 2.7rem;
+      font-size: 1.2rem;
+      color: #667eea;
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      grid-column: 1 / -1;
+    }
+
+    .checkbox-group input[type="checkbox"] {
+      width: auto;
+    }
+
+    .submit-btn {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      border: none;
+      padding: 1rem 2rem;
+      border-radius: 25px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+    }
+
+    .form-success {
+      text-align: center;
+      padding: 3rem;
+      background: rgba(34, 197, 94, 0.1);
+      border-radius: 15px;
+      border-left: 4px solid #22c55e;
+    }
+
+    .success-icon {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .contact-card {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 15px;
+      border-left: 4px solid #667eea;
+      transition: all 0.3s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(102, 126, 234, 0.2);
+    }
+
+    .contact-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-card h3 {
+      color: #667eea;
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-value {
+      color: #666;
+      margin-bottom: 1rem;
+      word-break: break-word;
+    }
+
+    .contact-link {
+      display: inline-block;
+      background: #667eea;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .contact-link:hover {
+      background: #764ba2;
+      transform: translateY(-2px);
+    }
+
+    .status-indicator {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.3rem 0.8rem;
+      border-radius: 15px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .status-indicator.online {
+      background: rgba(34, 197, 94, 0.2);
+      color: #16a34a;
+    }
+
+    .location-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .location-details {
+      margin-top: 2rem;
+    }
+
+    .location-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid rgba(102, 126, 234, 0.2);
+    }
+
+    .location-label {
+      font-weight: 600;
+      color: #667eea;
+    }
+
+    .map-placeholder {
+      background: rgba(102, 126, 234, 0.1);
+      border-radius: 15px;
+      padding: 3rem;
+      text-align: center;
+      border: 2px dashed #667eea;
+    }
+
+    .map-icon {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+    }
+
+    .map-btn {
+      background: #667eea;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 1rem;
+    }
+
+    .map-btn:hover {
+      background: #764ba2;
+      transform: translateY(-2px);
+    }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .social-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      text-align: center;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 15px;
+      transition: all 0.3s ease;
+      border-left: 4px solid #667eea;
+    }
+
+    .social-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(102, 126, 234, 0.2);
+    }
+
+    .social-card.linkedin { border-left-color: #0077b5; }
+    .social-card.github { border-left-color: #333; }
+    .social-card.email { border-left-color: #ea4335; }
+    .social-card.twitter { border-left-color: #1da1f2; }
+
+    .social-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .social-icon img {
+      width: 60px;
+      height: 60px;
+    }
+
+    .social-card h3 {
+      color: #667eea;
+      margin-bottom: 0.5rem;
+    }
+
+    .social-handle {
+      display: inline-block;
+      background: rgba(102, 126, 234, 0.1);
+      color: #667eea;
+      padding: 0.3rem 0.8rem;
+      border-radius: 15px;
+      font-weight: 600;
+      margin-top: 1rem;
+    }
+
+    .collaboration-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .collab-card {
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 15px;
+      border-left: 4px solid #667eea;
+    }
+
+    .collab-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .collab-card h3 {
+      color: #667eea;
+      margin-bottom: 1rem;
+    }
+
+    .collab-card ul {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    .collab-card li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid rgba(102, 126, 234, 0.2);
+    }
+
+    .collab-card li:before {
+      content: "✓ ";
+      color: #22c55e;
+      font-weight: bold;
+    }
+
+    footer {
+      background: rgba(51, 51, 51, 0.9);
+      color: white;
+      margin-top: 3rem;
+      padding: 2rem 0;
+      backdrop-filter: blur(10px);
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-contact {
+      display: flex;
+      gap: 1rem;
+      flex-direction: column;
+    }
+
+    .footer-contact a {
+      color: white;
+      text-decoration: none;
+      opacity: 0.8;
+      transition: opacity 0.3s ease;
+    }
+
+    .footer-contact a:hover {
+      opacity: 1;
+    }
+/* Scroll progress indicator */
+.scroll-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1);
+    z-index: 9999;
+    transition: width 0.1s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Alternative solid color version */
+.scroll-indicator.solid {
+    background: #007bff;
+}
+
+/* Thicker version */
+.scroll-indicator.thick {
+    height: 6px;
+}
+
+/* Bottom positioned version */
+.scroll-indicator.bottom {
+    top: auto;
+    bottom: 0;
+}
+    
